@@ -1,0 +1,88 @@
+/* I chose CSS Grid because it allows me to clearly define and control
+   the layout of major page sections (header, navigation, main content,
+   sidebar, and footer). Grid ensures each section is visually distinct
+   and easy to position without overlap. */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    display: grid;
+
+    /* Grid layout defining all five required sections */
+    grid-template-areas:
+        "header header"
+        "nav nav"
+        "main sidebar"
+        "footer footer";
+
+    grid-template-columns: 2fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #f5f5f5;
+}
+
+/* Header styling for strong visual separation */
+header {
+    grid-area: header;
+    background-color: #003f7d;
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+/* Navigation bar styling */
+nav {
+    grid-area: nav;
+    background-color: #e0e0e0;
+    padding: 0.75rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: #003f7d;
+    font-weight: bold;
+}
+
+/* Main content styling */
+main {
+    grid-area: main;
+    background-color: white;
+    padding: 1rem;
+    border: 1px solid #ccc;
+}
+
+/* Individual event styling for clarity */
+.event {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.event h2 {
+    color: #003f7d;
+}
+
+/* Sidebar styling */
+aside {
+    grid-area: sidebar;
+    background-color: #f0f0f0;
+    padding: 1rem;
+    border: 1px solid #ccc;
+}
+
+/* Footer styling */
+footer {
+    grid-area: footer;
+    background-color: #dcdcdc;
+    text-align: center;
+    padding: 1rem;
+}
